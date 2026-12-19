@@ -307,7 +307,7 @@ function installScreen() {
     h("ol.steps.card",
       h("li", "Open this page in ", h("b", "Safari"), "."),
       h("li", "Tap ", h("b", "Share"), " ", icon("share"), " (if you don't see it, tap ", h("b", "•••"), " first)."),
-      h("li", "Choose ", h("b", "Add to Home Screen"), ", then ", h("b", "Add"), "."),
+      h("li", "Tap ", h("b", "Add to Home Screen"), " (if you don't see it, tap ", h("b", "More"), " first), then ", h("b", "Add"), "."),
       h("li", "Open Sprout from its new icon.")),
     h("button.link", { onclick() { skipInstall = true; render(); } }, "Just look around here instead"),
     h("p.footnote", "Anything you log here won't move to the Home Screen version."));

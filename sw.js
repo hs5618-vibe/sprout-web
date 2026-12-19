@@ -1,6 +1,6 @@
 // Keeps a full copy of the app on the phone, so it opens with no signal.
 // VERSION is set by `npm run stamp`, so phones pick up every change.
-const VERSION = "83a0ea5014";
+const VERSION = "9aa459ced5";
 const CACHE = `sprout-${VERSION}`;
 const FILES = ["./", "app.js", "messages.js", "pace.js", "plant.js", "store.js", "ui.js", "style.css",
   "manifest.webmanifest", "icons/180.png", "icons/192.png", "icons/512.png"];
