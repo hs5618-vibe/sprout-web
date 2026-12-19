@@ -1,0 +1,9 @@
+{
+  "name": "sprout-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "stamp": "node tests/stamp.mjs"
+  }
+}
